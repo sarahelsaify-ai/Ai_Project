@@ -1,0 +1,15 @@
+PROJECT 13 — KNIGHT'S TOUR
+
+main.py
+  └── gui/interface.py
+       ├── algorithms/backtracking.py ─────┐
+       ├── algorithms/genetic_algorithm.py ├── core/board.py + core/utils.py
+       ├── algorithms/memetic_algorithm.py ┘
+       ├── gui/visualization.py
+       └── gui/comparison.py
+
+algorithms/ga_fitness.py
+  └── used by genetic_algorithm.py and memetic_algorithm.py
+
+tests/test_project.py
+  └── basic automated checks for shared rules and solver edge cases
